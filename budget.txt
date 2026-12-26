@@ -1,2 +1,2 @@
 Monthly Budget = 4000
-Saving gosl = 1200
+Saving goal = 1400
