@@ -1,0 +1,2 @@
+Monthly Budget =25000
+Saving goal = 20000
